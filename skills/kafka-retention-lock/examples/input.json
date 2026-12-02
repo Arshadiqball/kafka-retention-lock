@@ -1,0 +1,5 @@
+{
+  "spec": "policy retention ms 604800000",
+  "anchor": "retention ms",
+  "draft": "Set retention ms to 604800000."
+}
